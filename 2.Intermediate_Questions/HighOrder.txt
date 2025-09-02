@@ -1,0 +1,4 @@
+The function that takes function as a parameter is known as HighOrder function ;
+Or the function that returns that returns function;
+
+There are some built in high order functions, such as map(),filter(),reduce(),forEach();
